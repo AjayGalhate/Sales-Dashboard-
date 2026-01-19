@@ -1,0 +1,3 @@
+- Power BI / Tableau (for visualization)
+- Data Sources: Excel, SQL Server, CSV files (customizable)
+- ETL: Power Query for data cleaning and transformation
